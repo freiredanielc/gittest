@@ -13,6 +13,8 @@
  * Biblioteca que inclui a macro _delay_ms;
  */
 #include <util/delay.h>
+#include <stdio.h>
+#include <string.h>
 
 /**
  * Diretivas 
@@ -43,6 +45,9 @@ int main( void )
 		
 		PORTB &= ~(1<<5); // Seta em nível 0 o pino RB5 (led building off)
 		_delay_ms(1000);
+
+		//Teste de atualização do branch
+		printf("Senai\n");
     }
 
     return 0; //OK
